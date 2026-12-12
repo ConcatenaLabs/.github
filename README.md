@@ -1,2 +1,3 @@
 # .github
-Repository for workflows, issue templates, labels adn etc.
+
+The Concatena Labs organisation profile (`profile/README.md`) and shared workflow templates.
